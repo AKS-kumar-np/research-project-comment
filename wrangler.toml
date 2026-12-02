@@ -1,0 +1,9 @@
+name = "research-project-comment"
+main = "index.js"
+compatibility_date = "2026-09-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "comment-data"
+database_id = "ae5a0100-cf6b-4eb0-8f42-f1767dd72cff"
+migrations_dir = "node_modules/@waline/worker/migrations"
